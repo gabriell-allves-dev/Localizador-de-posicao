@@ -1,4 +1,4 @@
-# 🧮 Localizador de posição de mouse
+# 🐍 Localizador de posição de mouse
 
 Um Localizador de posição de mouse simples desenvolvida em Python para praticar lógica de programação.
 
