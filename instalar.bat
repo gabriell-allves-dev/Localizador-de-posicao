@@ -7,7 +7,7 @@ echo   Instalando dependencias do projeto
 echo =====================================
 echo.
 
-python -m pip install pyautogui
+py -m pip install pyautogui
 
 echo.
 echo =====================================
