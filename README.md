@@ -35,3 +35,10 @@ Um Localizador de posição de mouse simples desenvolvida em Python para pratica
 - Utilização de time.sleep().
 - Desestruturação de valores.
 - Interação com o mouse por meio da biblioteca PyAutoGUI.
+
+## 👨‍💻 Autor
+Desenvolvido por: **Gabriel Alves**.
+GitHub: [@gabriell-allves-dev](https://github.com/gabriell-allves-dev) 
+
+---
+⭐ Se este projeto foi útil, considere deixar uma estrela no repositório!
